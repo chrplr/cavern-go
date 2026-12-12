@@ -29,7 +29,7 @@ var (
 func update() {
 	switch state {
 	case StateMenu:
-		if spacePressed() {
+		if startPressed() {
 			state = StatePlay
 			game = NewGame(NewPlayer(), assets, audio)
 		} else {
@@ -45,7 +45,7 @@ func update() {
 		}
 
 	case StateGameOver:
-		if spacePressed() {
+		if startPressed() {
 			state = StateMenu
 			game = NewGame(nil, assets, audio)
 		}
