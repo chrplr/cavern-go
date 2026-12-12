@@ -24,6 +24,8 @@ Keyboard only.
 | Start  | Space / Enter |
 | Quit   | Esc |
 
+In the browser, Esc doesn't quit; close the tab instead.
+
 The picture below shows which key each action uses. They're all arrow keys, `Space` and `Enter`, which sit in the same place on every keyboard layout.
 
 ![Keyboard controls for Cavern](keyboard.svg)
